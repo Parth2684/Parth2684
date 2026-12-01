@@ -1,122 +1,144 @@
-<h1 align="center">Hi there! 👋 I'm Parth Bhosle</h1>
+# 👋 Hi, I'm Parth Bhosle
 
-<p align="center">
-  <em>💻 Software Engineer specializing in Rust, TypeScript, backend systems, and cross-platform application development.</em>
-</p>
+**Software Engineer | Rust Backend Development | Systems Programming | Full-Stack Engineering**
 
----
-
-<h2>📚 About Me</h2>
-
-- 💻 Full Stack Developer specializing in **Next.js**, **MERN**, **Rust** and modern web technologies  
-- 🎓 B.E. in Information Technology from **Vasantdada Patil College of Engineering, Mumbai**  
-- ⚙️ Skilled in designing scalable APIs, efficient database operations, and smooth UI/UX experiences  
-- ✉️ Reach me at: **bhosle6006@gmail.com**
-- 🌐 Visit my portfolio → [**parthbhosle.com**](https://parthbhosle.com)
-- 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/parth-bhosle-46a078271)  
-- 🧠 Always learning, optimizing, and experimenting with new web technologies  
+Building efficient backend systems, cross-platform applications, and practical software solutions.
 
 ---
 
-<h2>🚀 Projects</h2>
+## 💻 About Me
 
-
-### 🔹 [Unicloud](https://github.com/Parth2684/unicloud) — [Live](https://unicloud.parthbhosle.com)
-A full-stack platform that is actively developing secure cloud-account management  
-- Building a unified system for cloud sync and cloud management across multiple providers  
-- Implementing a Rust-powered backend with REST APIs and WebSockets for real-time updates 
-- Developing OAuth2.0 (Google) authentication, quota handling, and multi-cloud account integration
-- Tech stack: **Rust**, **Axum**, **SeaORM**, **tokio-tungstenite**, **Next.js**, **TypeScript**, **Tailwind**, **Zustand**
-
----
-
-### 🔹 [Documind](https://github.com/Parth2684/documind-native) — [Live](https://documind.parthbhosle.com)
-
-A cross-platform document accessibility application built with Rust and Tauri
-
-- Delivers OCR and offline text-to-speech across **Windows, Linux, and macOS**
-- Integrates **5 Gemini models** for OCR and structured document extraction from PDFs and images
-- Implements **multi-threaded Kokoro TTS** for parallel audio generation and faster document narration
-- Secures API credentials using **Stronghold encrypted storage** and stores data locally with **SQLite**
-- Tech stack: **Rust**, **Tauri**, **React**, **SQLx**, **SQLite**, **Gemini**, **Kokoro TTS**, **ONNX**
+- Software Engineer focused on **Rust, backend systems, and full-stack development**.
+- B.E. in Information Technology from **Vasantdada Patil College of Engineering, Mumbai**.
+- Experienced in building REST APIs, asynchronous services, database-driven applications, and real-time systems.
+- Currently exploring deeper Rust ecosystem concepts and contributing to established open-source projects.
+- 📧 Email: [bhosle6006@gmail.com](mailto:bhosle6006@gmail.com)
+- 🌐 Portfolio: [parthbhosle.com](https://parthbhosle.com)
+- 💼 LinkedIn: [Parth Bhosle](https://www.linkedin.com/in/parth-bhosle-46a078271)
 
 ---
 
-### 🔹 [CacheUpp](https://github.com/michael-020/CacheUp) — [Live](https://cacheupp.parthbhosle.com)
-A feature-rich social platform with posts, forums, and real-time chat  
-- Implemented Google OAuth 2.0 and secure cookie-based authentication  
-- Enhanced forum search accuracy by **30%** using **pgvector embeddings**  
-- Reduced state complexity by **20%** with **Zustand**, and added smooth **Framer Motion** transitions  
-- Tech stack: **TypeScript**, **MERN**, **pgvector**, **Prisma**, **Framer Motion**, **Zustand**
+## 🌍 Open Source Contributions
+
+### [Zed Editor](https://github.com/zed-industries/zed)
+
+Contributing bug fixes to [Zed](https://github.com/zed-industries/zed), a high-performance, multiplayer code editor built in Rust.
+
+**Merged Pull Requests:**
+
+- [#67607 – Prevent terminal text rendering jitter when resizing the panel](https://github.com/zed-industries/zed/pull/67607)
+- [#67696 – Fix Google AI response deserialization](https://github.com/zed-industries/zed/pull/67696)
+
+Interested in contributing to production-grade Rust codebases, debugging existing systems, and improving developer tooling.
 
 ---
 
-### 🔹 [Quizzo](https://github.com/Parth2684/quiz-app) — [Live](https://quizzo.parthbhosle.com)
-A full-stack quiz platform with secure authentication and real-time leaderboard  
-- Built with **NextAuth**, **Prisma ORM**, and **Zod** schema validation  
-- Enabled dynamic quiz creation with transactional logic and auto-scoring  
-- Enhanced UX with **Framer Motion** animations and responsive design  
-- Tech stack: **TypeScript**, **Next.js**, **Framer Motion**, **Prisma**, **NextAuth**
+## 🚀 Featured Projects
+
+### 🔹 [UniCloud](https://github.com/Parth2684/unicloud) | [Live Demo](https://unicloud.parthbhosle.com)
+
+A cloud-account management platform focused on unified access and cloud storage operations across providers.
+
+- Developing a unified platform for cloud synchronization and account management.
+- Building a Rust-powered backend with REST APIs and WebSockets for real-time communication.
+- Implementing Google OAuth 2.0 authentication, storage quota handling, and multi-cloud account integration.
+- Working on efficient file transfers and reducing memory overhead during large file operations.
+- **Tech stack:** Rust, Axum, Tokio, SQLx, SeaORM, PostgreSQL, Redis, Next.js, TypeScript, Tailwind CSS, Zustand.
 
 ---
 
-<h2>🛠️ Technologies & Tools</h2>
+### 🔹 [Documind](https://github.com/Parth2684/documind-native) | [Live Demo](https://documind.parthbhosle.com)
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="Next.js logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="Express logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="MongoDB logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" height="40" alt="Prisma logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" height="40" alt="Rust logo" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tauri/tauri-original.svg" height="40" alt="Tauri logo" />
-  <img src="https://img.shields.io/badge/Axum-4B275F?style=for-the-badge&logo=rust&logoColor=white" height="40" alt="Axum logo" />
-  <img src="https://img.shields.io/badge/SeaORM-1B6AC6?style=for-the-badge&logo=database&logoColor=white" height="40" alt="SeaORM logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git logo" />
-</div>
+A cross-platform document accessibility application built with Rust and Tauri.
+
+- Developed OCR and offline text-to-speech capabilities for Windows, Linux, and macOS.
+- Integrated multiple Gemini models for OCR and structured document extraction from PDFs and images.
+- Implemented multithreaded Kokoro TTS processing for parallel audio generation and document narration.
+- Secured API credentials using Stronghold encrypted storage.
+- Used SQLite for local data persistence and SQLx for database operations.
+- **Tech stack:** Rust, Tauri 2, React, SQLx, SQLite, Gemini API, Kokoro TTS, ONNX.
 
 ---
 
-<h2>📊 GitHub Stats</h2>
+### 🔹 [CacheUpp](https://github.com/michael-020/CacheUp) | [Live Demo](https://cacheupp.parthbhosle.com)
 
-<div align="center">
-  <a href="https://github-readme-stats-lilac-delta-38.vercel.app/api?username=Parth2684&show_icons=true&theme=radical" target="_blank" rel="noopener noreferrer">
-    <img src="https://github-readme-stats-lilac-delta-38.vercel.app/api?username=Parth2684&show_icons=true&theme=radical" height="180" alt="GitHub stats" class="cursor-pointer" />
-  </a>
-  <a href="https://github-readme-stats-lilac-delta-38.vercel.app/api/top-langs?username=Parth2684&locale=en&hide_title=false&layout=compact&card_width=600&langs_count=4&theme=radical&hide_border=false" target="_blank" rel="noopener noreferrer">
-    <img src="https://github-readme-stats-lilac-delta-38.vercel.app/api/top-langs?username=Parth2684&locale=en&hide_title=false&layout=compact&card_width=600&langs_count=4&theme=radical&hide_border=false" height="180" alt="Top languages" class="cursor-pointer" />
-  </a>
-</div>
+A full-stack social platform featuring posts, discussion forums, and real-time chat.
 
----
-
-<h2>🌱 Fun Fact</h2>
-
-> "Coding, to me, is the balance of logic and creativity — a craft of building meaningful experiences through code."
+- Implemented Google OAuth 2.0 and secure cookie-based authentication.
+- Improved forum search relevance using vector embeddings and PostgreSQL vector search.
+- Reduced frontend state complexity using Zustand.
+- Added interactive UI transitions using Framer Motion.
+- **Tech stack:** TypeScript, MERN, PostgreSQL, pgvector, Prisma, Zustand, Framer Motion.
 
 ---
 
-<h2>✨ Connect with Me</h2>
+### 🔹 [Quizzo](https://github.com/Parth2684/quiz-app) | [Live Demo](https://quizzo.parthbhosle.com)
 
-<div align="left">
-  <a href="mailto:bhosle6006@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/parth-bhosle-46a078271">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Parth2684">
-    <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=171515&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="GitHub" />
-  </a>
-</div>
+A full-stack quiz platform featuring authentication, dynamic quiz creation, and leaderboards.
+
+- Implemented authentication using NextAuth.
+- Built database operations using Prisma ORM and PostgreSQL.
+- Enabled dynamic quiz creation, transactional operations, and automatic scoring.
+- Used Zod for schema validation and Framer Motion for interactive UI experiences.
+- **Tech stack:** TypeScript, Next.js, NextAuth, Prisma, PostgreSQL, Zod, Framer Motion.
 
 ---
 
-<p align="center">
-  <em>Let’s build the future together, one commit at a time! 🌟</em>
-</p>
+## 🛠️ Technologies & Tools
+
+**Languages**
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+
+**Frontend & Desktop**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=black)
+
+**Infrastructure & Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Other technologies:** Axum, Tokio, SQLx, SeaORM, Redis, WebSockets, OAuth 2.0, ONNX, SQLite, Tailwind CSS, Zustand.
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats]([https://github-readme-stats-lilac-delta-38.vercel.app/api?username=Parth2684&show_icons=true&theme=radical](https://github-readme-stats-lilac-delta-38.vercel.app/api?username=Parth2684&show_icons=true&theme=radical))
+
+![Top Languages]([https://github-readme-stats-lilac-delta-38.vercel.app/api/top-langs?username=Parth2684&locale=en&layout=compact&langs_count=6&theme=radical](https://github-readme-stats-lilac-delta-38.vercel.app/api/top-langs?username=Parth2684&locale=en&hide_title=false&layout=compact&card_width=600&langs_count=4&theme=radical&hide_border=false))
+
+---
+
+## 🌱 Currently Exploring
+
+- Advanced Rust backend development and asynchronous programming.
+- Database performance, query optimization, and efficient data access.
+- Systems programming and performance-oriented application development.
+- Open-source development and collaborative software engineering.
+
+---
+
+## 🤝 Connect With Me
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhosle6006@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-bhosle-46a078271)
+[![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Parth2684)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://parthbhosle.com)
+
+---
+
+*Building, learning, and contributing — one commit at a time.*
