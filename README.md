@@ -22,12 +22,9 @@ Building efficient backend systems, cross-platform applications, and practical s
 
 ### [Zed Editor](https://github.com/zed-industries/zed)
 
-Contributing bug fixes to [Zed](https://github.com/zed-industries/zed), a high-performance, multiplayer code editor built in Rust.
+Contributing bug fixes and improvements to [Zed](https://github.com/zed-industries/zed), a high-performance, multiplayer code editor built in Rust.
 
-**Merged Pull Requests:**
-
-- [#67607 – Prevent terminal text rendering jitter when resizing the panel](https://github.com/zed-industries/zed/pull/67607)
-- [#67696 – Fix Google AI response deserialization](https://github.com/zed-industries/zed/pull/67696)
+**[View all merged pull requests →](https://github.com/zed-industries/zed/pulls?q=is%3Apr+state%3Amerged+author%3AParth2684)**
 
 Interested in contributing to production-grade Rust codebases, debugging existing systems, and improving developer tooling.
 
